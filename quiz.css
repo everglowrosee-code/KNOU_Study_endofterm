@@ -6,3 +6,9 @@
 .question-passage{margin:1.25rem 0;padding:1.25rem;border:1px solid var(--line);border-radius:.5rem;background:#fff;font-size:1rem;line-height:1.9;overflow-wrap:anywhere;white-space:pre-wrap}
 
 .practice-choice>span:nth-child(2){white-space:pre-wrap}
+
+.professor-keywords{margin-bottom:1.5rem}
+.practice-keyword-filter{display:flex;flex-direction:column;gap:.5rem;margin:1.25rem 0;font-size:1rem}
+.practice-keyword-filter select{width:100%;padding:.8rem;border:1px solid var(--line);border-radius:.5rem;background:#fff;color:var(--navy);font:inherit}
+.professor-keyword-list{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+.professor-keyword-list .chip{text-align:left;white-space:normal;line-height:1.6}
